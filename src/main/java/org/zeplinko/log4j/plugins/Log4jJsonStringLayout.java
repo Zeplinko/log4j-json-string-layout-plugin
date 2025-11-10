@@ -28,7 +28,7 @@ import java.io.StringWriter;
 import java.nio.charset.Charset;
 import java.util.Map;
 
-@Plugin(name = "LogJsonStringLayout", category = Core.CATEGORY_NAME, elementType = Layout.ELEMENT_TYPE, printObject = true)
+@Plugin(name = "Log4jJsonStringLayout", category = Core.CATEGORY_NAME, elementType = Layout.ELEMENT_TYPE, printObject = true)
 public class Log4jJsonStringLayout extends AbstractStringLayout {
     private static final String TIMESTAMP = "timestamp";
 
